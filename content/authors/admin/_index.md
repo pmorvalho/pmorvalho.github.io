@@ -202,7 +202,7 @@ work:
     date_start: 2020-02-01
     date_end: '2025-01-14'
     summary: |2-
-      I have served as a TA at Instituto Superior Técnico for [six different courses](/teaching/) across the scientific areas of *Artificial Intelligence* and *Programming Methodology*.
+      I served as a TA at Instituto Superior Técnico for [six different courses](/teaching/) across the scientific areas of *Artificial Intelligence* and *Programming Methodology*.
   - position: Junior Intern
     company_name: INESC-ID
     company_url: 'https://inesc-id.pt'
